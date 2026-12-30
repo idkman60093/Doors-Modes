@@ -58,9 +58,10 @@ local COMMANDS = {
 
 local AllowedPlayers = {
     ["kardindoorsgoat"] = true,
-    ["TestingDoorsScrip"] = true,
+    ["Paman8271"] = true,
     ["DaviGamer_NovaConta"] = true,
-    ["anbdnhucc"] = true
+    ["anbdnhucc"] = true,
+    ["Sonic_Shadowfx1234"] = true
 }
 
 local function _getGitAsset(url, fileName)
@@ -82,13 +83,15 @@ TextChatService.OnIncomingMessage = function(message)
 
         if player then
             if player.Name == "kardindoorsgoat" then
-                properties.PrefixText = "<font color='#FFD700'>[Owner]</font> " .. (message.PrefixText or "")
-            elseif player.Name == "TestingDoorsScrip" then
-                properties.PrefixText = "<font color='#00AAFF'>[Admin]</font><font color='#FFFFFF'> and </font><font color='#00FF00'>[Helper]</font> " .. (message.PrefixText or "")
+                properties.PrefixText = "<font color='#FFD700'>[Owner]</font>" .. (message.PrefixText or "")
+            elseif player.Name == "Paman8271" then
+                properties.PrefixText = "<font color='#00AAFF'>[Admin]</font><font color='#FFFFFF'> and </font><font color='#00FF00'>[Helper]</font>" .. (message.PrefixText or "")
             elseif player.Name == "DaviGamer_NovaConta" then
                 properties.PrefixText = "<font color='#00AAFF'>[Admin]</font>" .. (message.PrefixText or "")
             elseif player.Name == "anbdnhucc" then
-                properties.PrefixText = "<font color='#00FF00'>[Helper]</font> " .. (message.PrefixText or "")
+                properties.PrefixText = "<font color='#00FF00'>[Helper]</font>" .. (message.PrefixText or "")
+            elseif player.Name == "Sonic_Shadowfx1234" then
+                properties.PrefixText = "<font color='#00AAFF'>[Admin]</font>" .. (message.PrefixText or "")
             end
         end
     end
